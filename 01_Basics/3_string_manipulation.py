@@ -1,0 +1,11 @@
+# print("I love python \nPython is very easy\nThis is a new line")
+# print("Hello "+"Ibrahim")
+# print("Hello"+" Ibrahim")
+# print("Hello"+" "+"Ibrahim")
+
+print("Hello" + " Ibrahim")
+print("Hello " + "Ibrahim")
+print("Hello" + " Ibrahim")
+print("Hello" + " " + "Ibrahim")
+print("Hello" + " Ibrahim")
+print("Hello" + " " + "Ibrahim")

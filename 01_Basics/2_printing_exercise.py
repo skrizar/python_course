@@ -1,0 +1,6 @@
+# print ('Hello')
+# print(3)
+# print(3+7)
+print('I Love Python')
+print('')
+print('print("I Love Python")')
